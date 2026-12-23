@@ -46,6 +46,18 @@ API keys, credentials, and customer information are not included in this reposit
 - Expanded store FAQ and policy database.
 - Deployment and performance monitoring.
 
+
+## Project Screenshots
+
+### 1. n8n Workflow Overview
+![Workflow Overview](workflow ai-agent.png)
+
+### 2. Product Comparison Demo
+![Product Comparison](demo chat.png)
+
+### 3. Customer Enquiry Logging
+![Customer Enquiry Logging](customer enquiry demo.png)
+
 ## Author
 
 Chinedu Obioma Chidumebi
